@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Playful tilted card shadow -->
+  <rect x="8" y="10" width="50" height="50" rx="14" transform="rotate(4 33 35)" fill="#052e16" />
+  <!-- Golden yellow main badge -->
+  <rect x="6" y="6" width="50" height="50" rx="14" transform="rotate(-3 31 31)" fill="#facc15" stroke="#052e16" stroke-width="4" />
+  <!-- Inner highlight -->
+  <path d="M14 13H46" stroke="#fef08a" stroke-width="3" stroke-linecap="round" />
+  <!-- 4-Leaf Lucky Clover in rich green -->
+  <g transform="translate(31, 31) rotate(-3)">
+    <!-- Top Leaf -->
+    <path d="M0 -3 C-7 -12, -11 -19, 0 -17 C11 -19, 7 -12, 0 -3 Z" fill="#16a34a" stroke="#052e16" stroke-width="3" stroke-linejoin="round" />
+    <!-- Bottom Leaf -->
+    <path d="M0 3 C-7 12, -11 19, 0 17 C11 19, 7 12, 0 3 Z" fill="#16a34a" stroke="#052e16" stroke-width="3" stroke-linejoin="round" />
+    <!-- Left Leaf -->
+    <path d="M-3 0 C-12 -7, -19 -11, -17 0 C-19 11, -12 7, -3 0 Z" fill="#22c55e" stroke="#052e16" stroke-width="3" stroke-linejoin="round" />
+    <!-- Right Leaf -->
+    <path d="M3 0 C12 -7, 19 -11, 17 0 C19 11, 12 7, 3 0 Z" fill="#22c55e" stroke="#052e16" stroke-width="3" stroke-linejoin="round" />
+    <!-- Center Golden Star / Dot -->
+    <circle cx="0" cy="0" r="4" fill="#fde047" stroke="#052e16" stroke-width="2.5" />
+  </g>
+  <!-- Sparkle Top Right -->
+  <path d="M51 11L52.5 14.5L56 16L52.5 17.5L51 21L49.5 17.5L46 16L49.5 14.5L51 11Z" fill="#ffffff" stroke="#052e16" stroke-width="1.5" stroke-linejoin="round" />
+</svg>

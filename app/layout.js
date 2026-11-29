@@ -29,8 +29,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Luck Now | Lucky Draw",
-  description: "Fun & Fancy Lucky Draw App",
+  title: "Luck Now | Creator Giveaways & Lucky Draw",
+  description: "Host hype giveaways, share your link, and pick lucky fans!",
+  icons: {
+    icon: "/icon.svg",
+    shortcut: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({ children }) {

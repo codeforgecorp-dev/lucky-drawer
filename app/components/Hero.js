@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import { Sparkles, LayoutDashboard, Share2, PlusCircle } from "lucide-react";
 
 const Hero = () => {
@@ -33,10 +34,12 @@ const Hero = () => {
           Create a Giveaway
         </button>
 
-        <button className="bg-green-800 hover:bg-green-700 text-white font-heading font-bold text-lg px-7 py-3.5 rounded-full border-2 border-green-950 shadow-md hover:scale-105 transition cursor-pointer flex items-center gap-2">
-          <LayoutDashboard size={22} />
-          Admin Dashboard
-        </button>
+        <Link href="https://main-gull-3262.accounts.dev/sign-in">
+          <button  className="bg-green-800 hover:bg-green-700 text-white font-heading font-bold text-lg px-7 py-3.5 rounded-full border-2 border-green-950 shadow-md hover:scale-105 transition cursor-pointer flex items-center gap-2">
+            <LayoutDashboard size={22} />
+            Admin Dashboard
+          </button>
+        </Link>
 
         <button className="bg-white hover:bg-yellow-100 text-green-950 font-heading font-bold text-lg px-7 py-3.5 rounded-full border-2 border-green-950 shadow-md hover:scale-105 transition cursor-pointer flex items-center gap-2">
           <Share2 size={22} />
